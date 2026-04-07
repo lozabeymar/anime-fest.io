@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Fest Chuquiago 2026</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to left, rgba(255, 0, 0, 0.514), rgba(0, 0, 255, 0.575));
+    color: #333;
+}
+
+header {
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header nav ul {
+    list-style-type: none;
+    margin: 10px 0;
+}
+
+header nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.slogan {
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+.hero {
+    position: relative;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: cover;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+.hero h2 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.cta-button {
+    background-color: #ff4081; 
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+#event {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+    border: 2px solid #6a1b9a; 
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); 
+    margin-top: 20px; 
+}
+
+#event h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #6a1b9a; 
+}
+
+#event p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    color: #555;
+}
+
+#activities {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+    border: 2px solid #6a1b9a; 
+    border-radius: 10px; 
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); 
+    margin-top: 20px; 
+}
+
+#activities h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #6a1b9a; 
+}
+
+#activities ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+#activities li {
+    font-size: 1.2em;
+    padding: 10px 0;
+    color: #333;
+    border-bottom: 1px solid #eee; 
+}
+
+#activities li:last-child {
+    border-bottom: none; 
+}
+
+#schedule {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+    border: 2px solid #6a1b9a; 
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); 
+    margin-top: 20px;
+}
+
+#schedule h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+#schedule p {
+    font-size: 1.2em;
+    color: #555;
+}
+
+#location {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+    border: 2px solid #6a1b9a; 
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); 
+    margin-top: 20px;
+}
+
+#location h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+#location img {
+    width: 100%;
+    max-width: 600px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#register {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+    border: 2px solid #6a1b9a; 
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); 
+    margin-top: 20px;
+}
+
+#register h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+#register .cta-button {
+    background-color: #6a1b9a; 
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 20px;
+}
+.img-box {
+    width: 450px;
+    height: 450px;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    display: flex;                   
+}
+.img-box2 {
+    width: 250px;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    display: flex;                   
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    transition: 0.4s;
+}
+
+.img-box img:hover {
+    transform: scale(1.1);
+}
+
+footer {
+    background-color: #6a1b9a;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer p {
+    font-size: 1.2em;
+}
+
+footer ul {
+    list-style-type: none;
+    margin: 10px 0;
+}
+
+footer ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+footer ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#schedule {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+    border: 2px solid #6a1b9a; 
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); 
+    margin-top: 20px;
+}
+
+#schedule h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #6a1b9a; 
+}
+
+.day {
+    margin-bottom: 30px; 
+}
+
+.day h3 {
+    font-size: 2em;
+    color: #6a1b9a; 
+    margin-bottom: 15px;
+}
+
+.day ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.day li {
+    font-size: 1.2em;
+    color: #333;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.day li:last-child {
+    border-bottom: none; 
+}
+
+.day li strong {
+    color: #6a1b9a; 
+}
+.contenedor {
+  display: flex;
+  gap: 15px;
+  justify-content: center;  
+  align-items: center;      
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#event">Sobre el Evento</a></li>
+                <li><a href="#activities">Actividades</a></li>
+                <li><a href="#schedule">Cronograma</a></li>
+                <li><a href="#location">Ubicación</a></li>
+            </ul>
+        </nav>
+        <h1>Anime Fest Chuquiago 2026</h1>
+        <p class="slogan">¡Vive la cultura anime como nunca antes!</p>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h2>¡No te lo puedes perder!</h2>
+            <p>18 y 19 de abril, de 10:00 a 22:00 | Centro de Convenciones Chuquiago Marka</p>
+            <a href="#register" class="cta-button">Compra tu entrada</a>
+        </div>
+    </section>
+<br>
+    <section id="event">
+        <h2>¡Bienvenidos a Anime Fest Chuquiago 2026!</h2>
+        <p>Nos complace darles la bienvenida al Anime Fest Chuquiago 2026, un evento único dedicado a todos los fanáticos del anime, manga y cultura japonesa. ¡Este evento ha sido cuidadosamente diseñado para ofrecerte una experiencia inolvidable!
+ 
+            Patito SRL, organizador de este evento, se enorgullece de traer a La Paz la mejor mezcla de actividades, entretenimiento y cultura, creando un espacio donde todos los fanáticos del anime puedan conectarse, divertirse y celebrar lo que más les apasiona. Desde proyecciones hasta concursos de cosplay, ¡hay algo para todos!
+            
+            Gracias por ser parte de esta aventura y por apoyar la comunidad anime. ¡Prepárate para vivir una experiencia llena de magia, creatividad y diversión!</p>
+    <center>
+        <div class="img-box">
+            <img src="5707325.jpg">
+        </div>
+    </center>
+    </section>
+
+
+    <section id="activities">
+        <h2>Actividades Principales</h2>
+        <ul>
+            <li>
+                <h3>Concurso Cosplay</h3>
+                <p>Participa en nuestro divertido concurso de cosplay, donde podrás mostrar tu mejor disfraz de personajes de anime.</p>
+            </li>
+            <li>
+                <h3>Zona Gamer</h3>
+                <p>Disfruta de juegos exclusivos en nuestra zona gamer. ¡Ven a desafiar a tus amigos y a competir por increíbles premios!</p>
+            </li>
+            <li>
+                <h3>Karaoke Anime</h3>
+                <p>¡Saca a relucir tu talento y canta tus openings favoritos en nuestro karaoke anime!</p>
+            </li>
+            <li>
+                <h3>Proyección de Openings</h3>
+                <p>Ven a disfrutar de los mejores openings de anime en una pantalla gigante con tus amigos.</p>
+            </li>
+            <li>
+                <h3>Stands de Merchandising</h3>
+                <p>Compra tus productos favoritos de anime en los diversos stands de merchandising que tendremos en el evento.</p>
+            </li>
+            <li>
+                <h3>Invitados Especiales</h3>
+                <p>Conoce a reconocidos invitados especiales del mundo del anime y participa en actividades exclusivas con ellos.</p>
+            </li>
+        </ul>
+    </section>
+
+
+    <section id="schedule">
+        <h2>Cronograma</h2>
+        <div class="day">
+            <h3>Día 1: Sábado 18 de abril</h3>
+            <ul>
+                <li><strong>Concurso Cosplay:</strong> ¡Demuestra tu talento y participa en el concurso de cosplay! Viste a tu personaje favorito y gana increíbles premios.</li>
+                <li><strong>Zona Gamer:</strong> Ven a disfrutar de nuestra zona gamer, con consolas, torneos y juegos exclusivos para todos los fanáticos de los videojuegos.</li>
+                 <div class="contenedor">
+                   <img src="cosplay.jpeg" width="250px" height="250px">
+                   <img src="OIP.webp" width="250px" height="250px">
+                </div>
+            </ul>
+        </div>
+        <div class="day">
+            <h3>Día 2: Domingo 19 de abril</h3>
+            <ul>
+                <li><strong>Karaoke Anime:</strong> Canta los openings más épicos de tus animes favoritos. ¡Demuestra tu talento y disfruta con los demás!</li>
+                <li><strong>Proyección de Openings:</strong> Ven y disfruta de los openings más icónicos en pantalla gigante. ¡Un recorrido por la música más popular del anime!</li>
+            </ul>
+        </div>
+        <div class="day">
+            <h3>Día 3: Lunes 20 de abril</h3>
+            <ul>
+                <li><strong>Invitados Especiales:</strong> Conoce a nuestros invitados especiales del mundo del anime. ¡No te pierdas las entrevistas y paneles con los creadores más importantes del anime!</li>
+                 <div class="contenedor">
+                   <img src="image.jpg" width="300px" height="250px">
+                   <img src="OIP (1).webp" width="300px" height="250px">
+                </div>
+            </ul>
+        </div>
+    </section>
+
+    <section id="location">
+        <h2>Ubicación</h2>
+        <p>Centro de Convenciones Chuquiago Marka, La Paz</p>
+        <div class="contenedor">
+                <img src="campo ferial.jpg" width="300px" height="250px">
+            </div>
+        <br>  
+        <a href="https://maps.app.goo.gl/MhZNKrMEFYNvnj7aA">CAMPO FERIAL CHUQIAGO MARKA</a>
+    </section>
+
+
+    <section id="register">
+        <h2>¡Regístrate Ahora!</h2>
+        <a href="registro.html" class="cta-button">Regístrate Aquí</a>
+    </section>
+
+
+    <footer>
+        <p>&copy; 2026 Anime Fest Chuquiago | Síguenos en nuestras redes sociales</p>
+        <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Twitter</a></li>
+        </ul>
+    </footer>
+</body>
+</html>
